@@ -1,0 +1,69 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build outputs
+dist/
+build/
+out/
+coverage/
+htmlcov/
+*.egg-info/
+
+# Model weights and datasets (keep large/licensed assets out of Git)
+models/
+checkpoints/
+datasets/
+data/raw/
+data/processed/
+*.pt
+*.pth
+*.onnx
+*.h5
+*.tflite
+*.joblib
+*.pkl
+
+# Local databases and runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+tmp/
+temp/
+
+# IDEs and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test and tooling artifacts
+.coverage
+coverage.xml
+.nyc_output/
+playwright-report/
+test-results/
+
+# Secrets, certificates, and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+docs/
