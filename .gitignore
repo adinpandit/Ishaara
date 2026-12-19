@@ -66,4 +66,3 @@ test-results/
 *.p12
 *.pfx
 secrets/
-docs/
